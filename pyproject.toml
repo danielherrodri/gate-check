@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gate-check"
+dynamic = ["version"]
+description = "Comprueba la fiabilidad de una cadena, el margen por tarea y una imagen Open Graph."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+authors = [{name = "Daniel Rodríguez Herrera"}]
+dependencies = []
+
+[project.scripts]
+gate-check = "gate_check:main"
+
+[tool.setuptools]
+py-modules = ["gate_check"]
+
+[tool.setuptools.dynamic]
+version = {attr = "gate_check.__version__"}
